@@ -204,3 +204,52 @@ body.carta-enter-next main{
   .menu-division__grid{ grid-template-columns:1fr; }
   .menu-division__grid--compact{ grid-template-columns:1fr; }
 }
+
+/* ==========================================================================
+   Menus especiais (Ano Novo / Grupos de Natal)
+   ========================================================================== */
+.carta-specials{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:14px;
+}
+.carta-specials:empty{ display:none; }
+.carta-specials__btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 18px;
+  border:1px solid rgba(214,178,110,.55);
+  border-radius:999px;
+  font-family:var(--ff-display);
+  font-style:italic;
+  font-size:.86rem;
+  color:#f3dfb4;
+  text-decoration:none;
+  background:rgba(34,16,7,.35);
+  backdrop-filter:blur(6px);
+  transition:background .25s ease, border-color .25s ease, color .25s ease;
+}
+.carta-specials__btn::before{ content:'\2726'; font-style:normal; font-size:.7rem; color:#d6b26e; }
+.carta-specials__btn--plain::before{ content:'\2190'; font-size:.8rem; }
+.carta-specials__btn:hover{ border-color:#d6b26e; background:rgba(214,178,110,.12); }
+.carta-specials__btn.is-active{
+  background:linear-gradient(135deg, #d6b26e, #b8924a);
+  border-color:transparent;
+  color:var(--color-dark);
+  pointer-events:none;
+}
+.carta-specials__btn.is-active::before{ color:var(--color-dark); }
+
+.carta-content{ padding-top:290px; }
+@media (max-width:760px), (min-width:761px) and (max-width:1024px) and (orientation:portrait){
+  .carta-specials{ margin-top:10px; gap:8px; padding:0 4vw; }
+  .carta-specials__btn{ padding:7px 14px; font-size:.8rem; }
+  .carta-content{ padding-top:380px; }
+}
+.carta-hero__row + .carta-specials{ margin-top:36px; }
+@media (max-width:760px), (min-width:761px) and (max-width:1024px) and (orientation:portrait){
+  .carta-hero__row + .carta-specials{ margin-top:24px; }
+}

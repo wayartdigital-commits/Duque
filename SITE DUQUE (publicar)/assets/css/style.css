@@ -1007,3 +1007,48 @@ h1,h2,h3{ font-family:var(--ff-display); margin:0; }
   .sobre__title{ font-size:1rem; margin-bottom:4px; }
   .sobre__text{ font-size:.92rem; line-height:1.55; }
 }
+
+/* ==========================================================================
+   SAZONAL — Ano Novo / Menus de Grupo (Natal)
+   ========================================================================== */
+.hero__seasonal{
+  display:flex; flex-direction:column; align-items:center; gap:12px;
+  margin-top:-22px;
+}
+.hero__seasonal-label{
+  display:flex; align-items:center; gap:14px;
+  font-family:var(--ff-body); font-weight:800; font-size:.66rem;
+  letter-spacing:.28em; text-transform:uppercase; color:#d6b26e;
+}
+.hero__seasonal-label::before,
+.hero__seasonal-label::after{
+  content:''; width:34px; height:1px; background:rgba(214,178,110,.6);
+}
+.hero__seasonal-links{ display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; justify-content:center; }
+.hero__seasonal-links a{
+  font-family:var(--ff-display); font-style:italic; font-size:1.08rem;
+  color:var(--color-cream); text-decoration:none;
+  background:linear-gradient(#d6b26e,#d6b26e) left bottom / 0 1px no-repeat;
+  padding-bottom:3px; transition:background-size .3s ease, color .3s ease;
+  text-shadow:0 2px 14px rgba(0,0,0,.55);
+}
+.hero__seasonal-links a:hover,
+.hero__seasonal-links a:focus-visible{ background-size:100% 1px; color:#f3dfb4; }
+.hero__seasonal-sep{ color:rgba(214,178,110,.8); }
+html:not([lang="pt"]) .only-pt{ display:none !important; }
+@media (max-width:760px){
+  .hero__seasonal{ margin-top:-30px; gap:10px; }
+  .hero__seasonal-links{ flex-direction:column; align-items:center; gap:6px; }
+  .hero__seasonal-sep{ display:none !important; }
+  .hero__seasonal-links a{ font-size:1.02rem; }
+}
+
+.festive-eyebrow{
+  text-align:center; font-family:var(--ff-body); font-weight:800; font-size:.72rem;
+  letter-spacing:.3em; color:#d6b26e; margin:0 0 14px;
+}
+.festive-note{ text-align:center; font-size:.8rem; color:var(--color-cream-soft); opacity:.7; margin-top:10px; }
+
+.grupo-cta{ text-align:center; color:var(--color-cream); margin-top:10px; }
+.grupo-cta p{ margin-bottom:22px; font-size:.95rem; }
+.grupo-cta a:not(.btn){ color:var(--color-primary-light); font-weight:700; }
