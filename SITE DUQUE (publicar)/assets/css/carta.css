@@ -253,3 +253,4 @@ body.carta-enter-next main{
 @media (max-width:760px), (min-width:761px) and (max-width:1024px) and (orientation:portrait){
   .carta-hero__row + .carta-specials{ margin-top:24px; }
 }
+.menu-category[id]{ scroll-margin-top:40px; }
