@@ -130,7 +130,11 @@
 
   if (location.hash) {
     var target = document.getElementById(location.hash.slice(1));
-    if (target) setTimeout(function () { target.scrollIntoView(); }, 60);
+    var jump = function () {
+      if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - 40, behavior: 'instant' });
+    };
+    if (document.readyState === 'complete') setTimeout(jump, 60);
+    else window.addEventListener('load', function () { setTimeout(jump, 60); });
   }
 
   var cartaHero = document.getElementById('cartaHero');
