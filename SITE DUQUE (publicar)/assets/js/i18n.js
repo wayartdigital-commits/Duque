@@ -4,6 +4,8 @@
   var translations = {
 
     pt: {
+      festive_label: "Época festiva",
+      btn_ano_novo: "Menu de Ano Novo",
       nav_menu: "Menu",
       nav_sobre: "Sobre",
       nav_contactos: "Contactos",
@@ -33,6 +35,8 @@
     },
 
     en: {
+      festive_label: "Festive season",
+      btn_ano_novo: "New Year's Menu",
       nav_menu: "Menu",
       nav_sobre: "About",
       nav_contactos: "Contact",
@@ -62,6 +66,8 @@
     },
 
     fr: {
+      festive_label: "Fêtes de fin d’année",
+      btn_ano_novo: "Menu du Nouvel An",
       nav_menu: "Menu",
       nav_sobre: "À Propos",
       nav_contactos: "Contact",
@@ -91,6 +97,8 @@
     },
 
     es: {
+      festive_label: "Temporada festiva",
+      btn_ano_novo: "Menú de Año Nuevo",
       nav_menu: "Menú",
       nav_sobre: "Sobre",
       nav_contactos: "Contacto",
@@ -120,6 +128,8 @@
     },
 
     it: {
+      festive_label: "Stagione delle feste",
+      btn_ano_novo: "Menu di Capodanno",
       nav_menu: "Menu",
       nav_sobre: "Chi Siamo",
       nav_contactos: "Contatti",
