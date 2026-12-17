@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#221007">
+<title>Restaurante Duque — Menu de Ano Novo</title>
+<meta name="description" content="Menu de Ano Novo 2026/27 do Restaurante Duque, em Lisboa: couvert, entradas, pratos principais, opção vegetariana e sobremesas.">
+<link rel="canonical" href="https://www.duquerestaurante.com/menu-ano-novo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Restaurante Duque">
+<meta property="og:title" content="Restaurante Duque — Menu de Ano Novo">
+<meta property="og:description" content="Menu de Ano Novo 2026/27 do Restaurante Duque, em Lisboa.">
+<meta property="og:url" content="https://www.duquerestaurante.com/menu-ano-novo.html">
+<meta property="og:image" content="https://www.duquerestaurante.com/assets/img/bg-main.jpg">
+<meta property="og:locale" content="pt_PT">
+<link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=135">
+<link rel="stylesheet" href="assets/css/carta.css?v=30">
+</head>
+<body>
+
+<div class="site-bg" aria-hidden="true"></div>
+<div class="carta-overlay"></div>
+
+<div class="carta-hero" id="cartaHero">
+  <div class="carta-hero__row">
+    <a href="index.html" class="carta-back btn btn--ghost" id="backBtn" aria-label="Voltar ao início">&#8592; Voltar</a>
+    <a href="index.html#hero">
+      <img class="carta-hero__logo" src="assets/img/logo-white.png" alt="Restaurante Duque">
+    </a>
+  </div>
+  <nav class="carta-specials" id="cartaSpecials" aria-label="Menus especiais"></nav>
+</div>
+
+<main>
+  <div class="carta-content">
+    <section class="menu-division">
+      <p class="festive-eyebrow" id="festiveEyebrow">2026 · 2027</p>
+      <h1 class="menu-division__title" id="festiveTitle">Menu de Ano Novo</h1>
+      <div class="menu-division__grid menu-division__grid--compact" id="festiveGrid"></div>
+    </section>
+    <p class="festive-note" id="festiveNote"></p>
+  </div>
+</main>
+
+<div class="cookie-banner" id="cookieBanner">
+  <p class="cookie-banner__text">
+    Utilizamos armazenamento local essencial ao funcionamento do site (idioma e este aviso) e o
+    mapa incorporado do Google Maps. Consulte a nossa
+    <a href="privacidade.html">Política de Privacidade e Cookies</a>.
+  </p>
+  <button type="button" class="btn btn--primary cookie-banner__btn" id="cookieAccept">Aceitar</button>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var MENU = {
+    pt: {
+      title: "Menu de Ano Novo", back: "Voltar",
+      note: "Preços em euros com IVA incluído à taxa legal em vigor.",
+      cats: [
+        { name: "Couvert", wide: true, items: [
+          ["Pão, Azeitonas e Paté de Sardinha", "5.00"], ["Queijo Seco", "5.00"], ["Pão", "3.00"] ]},
+        { name: "Entradas", items: [
+          ["Caldo Verde", "9.00", "Sopa com couve portuguesa e uma rodela de chouriço"],
+          ["Pastéis de Bacalhau — 4 unidades", "10.00"],
+          ["Trouxa de Queijo de Cabra", "10.00", "Queijo de cabra envolvido em massa filó com frutos secos e compota"],
+          ["Ceviche de Peixe Branco", "16.00", "Com batata-doce, cebola, milho frito e sumo de limão"],
+          ["Atum Braseado", "18.00", "Com batata-doce e cebola caramelizada"],
+          ["Camarão ao Alho", "23.00", "Com alecrim e citrinos"],
+          ["Mexilhão à Duque", "20.00", "Com pimentos, cebola, manjericão e alho"] ]},
+        { name: "Principais", items: [
+          ["Camarão Tigre Grelhado", "30.00", "Com arroz de citrinos e manga"],
+          ["Polvo Assado no Forno", "24.00", "Com puré de batata-doce e palha de alho francês"],
+          ["Bacalhau à Duque", "25.00", "Com batata a murro, esparregado e azeite de chouriço"],
+          ["Arroz do Mar", "23.00", "Com peixe, amêijoa, mexilhão e camarão"],
+          ["Bife à Duque", "25.00", "Grelhado, com molho de queijo da serra e trufa. Com batata frita"],
+          ["Bochecha de Porco", "22.00", "Cozida a baixa temperatura. Com polenta"],
+          ["Perna de Pato com Arroz do Mesmo", "23.00", "Perna confitada com arroz de pato"],
+          ["Borrego Grelhado", "25.00", "Com molho de citrinos. Com batatas fritas"] ]},
+        { name: "Vegetariano", items: [
+          ["Risotto de Cogumelos Trufado", "19.00"] ]},
+        { name: "Sobremesas", items: [
+          ["Mousse de Chocolate com Flor de Sal", "9.00"],
+          ["Cheesecake de Morango", "9.00"],
+          ["Toucinho do Céu", "10.00"] ]}
+      ]
+    },
+    en: {
+      title: "New Year's Menu", back: "Back",
+      note: "Prices in Euros with VAT included at the legal rate in force in Portugal.",
+      cats: [
+        { name: "Couvert", wide: true, items: [
+          ["Bread, Olives and Sardine Pâté", "5.00"], ["Dry Cheese", "5.00"], ["Bread", "3.00"] ]},
+        { name: "Starters", items: [
+          ["Caldo Verde", "9.00", "Soup with Portuguese cabbage and a slice of chorizo"],
+          ["Cod Cakes — 4 units", "10.00"],
+          ["Goat Cheese Bundle", "10.00", "Goat cheese wrapped in filo pastry with nuts and jam"],
+          ["White Fish Ceviche", "16.00", "With sweet potato, onion, fried corn and lemon juice"],
+          ["Braised Tuna", "18.00", "With sweet potato and caramelized onion"],
+          ["Garlic Shrimp", "23.00", "With rosemary and citrus sauce"],
+          ["Mussels à la Duque", "20.00", "With peppers, onion, basil and garlic"] ]},
+        { name: "Mains", items: [
+          ["Grilled Tiger Shrimp", "30.00", "With mango citrus rice"],
+          ["Oven-Roasted Octopus", "24.00", "With sweet potato purée and shoestring leek"],
+          ["Duque's Cod", "25.00", "With roasted potatoes, creamy vegetables and chorizo olive oil"],
+          ["Sea Rice", "23.00", "With fish, clams, mussels and shrimp"],
+          ["Duque's Special Steak", "25.00", "Grilled, with Serra cheese sauce and truffle. With French fries"],
+          ["Pork Cheek", "22.00", "Cooked at low temperature. With polenta"],
+          ["Duck Leg with Duck Rice", "23.00", "Confit duck leg with duck rice"],
+          ["Grilled Lamb", "25.00", "With citrus sauce. With French fries"] ]},
+        { name: "Vegetarian", items: [
+          ["Truffled Mushroom Risotto", "19.00"] ]},
+        { name: "Desserts", items: [
+          ["Chocolate Mousse with Fleur de Sel", "9.00"],
+          ["Strawberry Cheesecake", "9.00"],
+          ["Toucinho do Céu", "10.00", "Traditional Portuguese egg-based dessert"] ]}
+      ]
+    },
+    es: {
+      title: "Menú de Año Nuevo", back: "Volver",
+      note: "Precios en euros con IVA incluido a la tasa legal vigente.",
+      cats: [
+        { name: "Couvert", wide: true, items: [
+          ["Pan, Aceitunas y Paté de Sardina", "5.00"], ["Queso Seco", "5.00"], ["Pan", "3.00"] ]},
+        { name: "Entrantes", items: [
+          ["Caldo Verde", "9.00", "Sopa con repollo portugués y una rodaja de chorizo"],
+          ["Pasteles de Bacalao — 4 unidades", "10.00"],
+          ["Paquete de Queso de Cabra", "10.00", "Queso de cabra envuelto en masa filo con frutos secos y mermelada"],
+          ["Ceviche de Pescado Blanco", "16.00", "Con boniato, cebolla, maíz frito y zumo de limón"],
+          ["Atún Braseado", "18.00", "Con boniato y cebolla caramelizada"],
+          ["Gambas al Ajillo", "23.00", "Con salsa de romero y cítricos"],
+          ["Mejillón del Duque", "20.00", "Con pimientos, cebolla, albahaca y ajo"] ]},
+        { name: "Principales", items: [
+          ["Gambas Tigre a la Parrilla", "30.00", "Con arroz cítrico con mango"],
+          ["Pulpo al Horno", "24.00", "Con puré de boniato y paja de puerro"],
+          ["Bacalao al Duque", "25.00", "Con patatas asadas, verduras cremosas y aceite de chorizo"],
+          ["Arroz de Mar", "23.00", "Con pescado, almejas, mejillones y gambas"],
+          ["Solomillo de Vaca al Duque", "25.00", "A la parrilla, con salsa de queso Serra y trufa. Con patatas fritas"],
+          ["Carrilleras de Cerdo Ibérico", "22.00", "Cocinadas a baja temperatura. Con polenta"],
+          ["Muslo de Pato con su Arroz", "23.00", "Muslo de pato confitado con arroz de pato"],
+          ["Cordero a la Parrilla", "25.00", "Con salsa cítrica. Con patatas fritas"] ]},
+        { name: "Vegetariano", items: [
+          ["Risotto de Setas Trufado", "19.00"] ]},
+        { name: "Postres", items: [
+          ["Mousse de Chocolate con Flor de Sal", "9.00"],
+          ["Cheesecake de Fresa", "9.00"],
+          ["Toucinho do Céu", "10.00", "Postre tradicional portugués a base de huevo"] ]}
+      ]
+    },
+    fr: {
+      title: "Menu du Nouvel An", back: "Retour",
+      note: "Prix en euros, TVA incluse au taux légal en vigueur au Portugal.",
+      cats: [
+        { name: "Couvert", wide: true, items: [
+          ["Pain, Olives et Pâté de Sardines", "5.00"], ["Fromage Sec", "5.00"], ["Pain", "3.00"] ]},
+        { name: "Entrées", items: [
+          ["Caldo Verde", "9.00", "Soupe au chou portugais et une tranche de chorizo"],
+          ["Beignets de Morue — 4 unités", "10.00"],
+          ["Aumônière de Fromage de Chèvre", "10.00", "Fromage de chèvre en pâte filo, fruits secs et confiture"],
+          ["Ceviche de Poisson Blanc", "16.00", "Avec patate douce, oignon, maïs frit et jus de citron"],
+          ["Thon Braisé", "18.00", "Avec patate douce et oignon caramélisé"],
+          ["Crevettes à l'Ail", "23.00", "Sauce au romarin et aux agrumes"],
+          ["Moules du Duque", "20.00", "Avec poivrons, oignons, basilic et ail"] ]},
+        { name: "Plats", items: [
+          ["Crevettes Tigrées Grillées", "30.00", "Avec riz aux agrumes et à la mangue"],
+          ["Poulpe Rôti au Four", "24.00", "Avec purée de patate douce et paille de poireau"],
+          ["Morue du Duque", "25.00", "Avec pommes de terre rôties, légumes crémeux et huile au chorizo"],
+          ["Riz de la Mer", "23.00", "Avec poisson, palourdes, moules et crevettes"],
+          ["Steak Spécial du Duque", "25.00", "Grillé, sauce au fromage Serra et truffe. Avec des frites"],
+          ["Joues de Porc Ibérique", "22.00", "Cuites à basse température. Avec de la polenta"],
+          ["Cuisse de Canard et son Riz", "23.00", "Cuisse de canard confite avec riz au canard"],
+          ["Agneau Grillé", "25.00", "Sauce aux agrumes. Avec des frites"] ]},
+        { name: "Végétarien", items: [
+          ["Risotto aux Champignons et à la Truffe", "19.00"] ]},
+        { name: "Desserts", items: [
+          ["Mousse au Chocolat à la Fleur de Sel", "9.00"],
+          ["Cheesecake à la Fraise", "9.00"],
+          ["Toucinho do Céu", "10.00", "Dessert portugais traditionnel aux œufs"] ]}
+      ]
+    }
+  };
+  MENU.it = MENU.en;
+
+  var lang = 'pt';
+  try { lang = localStorage.getItem('duque-lang') || 'pt'; } catch (e) {}
+  if (!MENU[lang]) lang = 'pt';
+  var data = MENU[lang];
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  document.documentElement.lang = lang === 'it' ? 'en' : lang;
+  document.title = 'Restaurante Duque — ' + data.title;
+  document.getElementById('festiveTitle').textContent = data.title;
+  document.getElementById('festiveNote').textContent = data.note;
+  document.getElementById('backBtn').innerHTML = '&#8592; ' + data.back;
+
+  var grid = document.getElementById('festiveGrid');
+  data.cats.forEach(function (cat) {
+    var block = el('div', 'menu-category' + (cat.wide ? ' menu-category--wide' : ''));
+    block.appendChild(el('h2', 'menu-category__title', cat.name));
+    cat.items.forEach(function (it) {
+      var wrap = el('div', 'menu-item');
+      var row = el('div', 'menu-item__row');
+      row.appendChild(el('span', 'menu-item__name', it[0]));
+      row.appendChild(el('span', 'menu-item__leader'));
+      row.appendChild(el('span', 'menu-item__price', it[1] + '€'));
+      wrap.appendChild(row);
+      if (it[2]) wrap.appendChild(el('p', 'menu-item__desc', it[2]));
+      block.appendChild(wrap);
+    });
+    grid.appendChild(block);
+  });
+
+  var hero = document.getElementById('cartaHero');
+  function upd() { hero.classList.toggle('is-hidden', window.scrollY > 25); }
+  window.addEventListener('scroll', upd, { passive: true });
+  upd();
+})();
+</script>
+<script>window.SPECIALS_CURRENT = 'ano';</script>
+<script src="assets/js/specials.js?v=1"></script>
+<script src="assets/js/cookie-consent.js?v=2"></script>
+</body>
+</html>
