@@ -13,8 +13,8 @@ Restaurante Duque is located at Rua do Duque, n.os 9 e 33, 1200-158 Lisboa, Port
 - Website: https://www.duquerestaurante.com/
 
 ## Menu
-- [Entradas e Petiscos (Starters & Sharing Plates)](https://www.duquerestaurante.com/carta-entradas.html)
-- [Pratos Principais (Main Courses)](https://www.duquerestaurante.com/carta-pratos.html)
+- [Carta — Comida (Food menu: starters, sharing plates, main courses, desserts)](https://www.duquerestaurante.com/carta-entradas.html)
+- [Bar (Drinks)](https://www.duquerestaurante.com/carta-bar.html)
 
 ## Reservations
 Reservations can be made online at https://www.duquerestaurante.com/#reservas or by phone at +351 213 428 579.
