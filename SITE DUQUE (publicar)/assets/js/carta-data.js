@@ -5,7 +5,7 @@ var MENU_DATA = {
     back: "Voltar ao site",
     note: "Preços em euros com IVA incluído à taxa legal em vigor. Nenhum prato, produto alimentar ou bebida, incluindo o couvert, pode ser cobrado se não for solicitado pelo cliente ou por este não for utilizado.",
     divisions: [
-      { name: "Entradas e Petiscos", categories: [
+      { name: "Comida", categories: [
         { name: "Couvert", wide: true, items: [
           { n: "Mix: Pão, Azeitonas e Azeite", p: "4.50" },
           { n: "Pão", p: "3.00" },
@@ -35,6 +35,33 @@ var MENU_DATA = {
           { n: "Prego", p: "15.00", d: "Bife de vaca em pão 'bolo do caco'" },
           { n: "Arroz de Tomate", p: "3.50" },
           { n: "Batatas Fritas", p: "3.50" }
+        ]},
+        { id: "pratos", name: "Peixes", items: [
+          { n: "Peixe da Lota Grelhado (1 pessoa)", p: "18.50", d: "Salmão, dourada, robalo ou atum com legumes e batatas" },
+          { n: "Misto de Peixe (2 pessoas)", p: "39.00", d: "Três variedades de peixe com legumes e batatas" },
+          { n: "Camarão Tigre Grelhado", p: "26.00", d: "Com esparguete, salteado em manjericão e hortelã" },
+          { n: "Polvo Assado no Forno", p: "20.00", d: "Com puré de batata-doce e palha de alho francês" },
+          { n: "Bacalhau à Duque", p: "20.00", d: "Com batata a murro, esparregado e azeite de chouriço" },
+          { n: "Bacalhau Gratinado", p: "20.00", d: "Com espinafres, natas, cebola e batatas" },
+          { n: "Lombo de Peixe da Lota", p: "19.00", d: "Com arroz de bivalves, limão e hortelã" },
+          { n: "Arroz do Mar", p: "19.00", d: "Com peixe, ameijoa, mexilhão e camarão" }
+        ]},
+        { name: "Carnes", items: [
+          { n: "Bife à Duque", p: "22.00", d: "Grelhado, com molho de alho e salsa. Com batata frita" },
+          { n: "Bochecha de Porco", p: "19.00", d: "Cozida a baixa temperatura. Com arroz de alho e coentros" },
+          { n: "Perna de Pato Confitada", p: "19.00", d: "Confitada em vinho do Porto. Com arroz de enchidos" },
+          { n: "Costeleta de Borrego", p: "20.00", d: "Grelhada, com molho cítrico. Com batatas fritas" }
+        ]},
+        { name: "Saladas e Vegetariano", items: [
+          { n: "Salada de Peito de Frango Grelhado", p: "15.00", d: "Alface, tomate, croutons, molho caeser" },
+          { n: "Salada de Camarão", p: "19.00", d: "Alface, tomate, cebola roxa, molho de iogurte e orégãos" },
+          { n: "Salada de Atum Fresco", p: "17.00", d: "Alface, tomate, ovo e molho caeser" },
+          { n: "Salada de Couscous e Queijo de Cabra", p: "14.50", d: "Couscous, alface, legumes e queijo de cabra" },
+          { n: "Braz de Legumes com Azeite Trufado", p: "15.00", d: "Com legumes, batata palha e ovo" },
+          { n: "Risotto de Cogumelos", p: "17.00" }
+        ]},
+        { name: "Sobremesas", items: [
+          { n: "Sobremesas do Dia", p: "8.00" }
         ]}
       ]},
       { name: "Bar", categories: [
@@ -111,35 +138,6 @@ var MENU_DATA = {
             { n: "Shot Cachaça", p: "3.50" }
           ]}
         ]}
-      ]},
-      { name: "Pratos Principais", categories: [
-        { name: "Peixes", items: [
-          { n: "Peixe da Lota Grelhado (1 pessoa)", p: "18.50", d: "Salmão, dourada, robalo ou atum com legumes e batatas" },
-          { n: "Misto de Peixe (2 pessoas)", p: "39.00", d: "Três variedades de peixe com legumes e batatas" },
-          { n: "Camarão Tigre Grelhado", p: "26.00", d: "Com esparguete, salteado em manjericão e hortelã" },
-          { n: "Polvo Assado no Forno", p: "20.00", d: "Com puré de batata-doce e palha de alho francês" },
-          { n: "Bacalhau à Duque", p: "20.00", d: "Com batata a murro, esparregado e azeite de chouriço" },
-          { n: "Bacalhau Gratinado", p: "20.00", d: "Com espinafres, natas, cebola e batatas" },
-          { n: "Lombo de Peixe da Lota", p: "19.00", d: "Com arroz de bivalves, limão e hortelã" },
-          { n: "Arroz do Mar", p: "19.00", d: "Com peixe, ameijoa, mexilhão e camarão" }
-        ]},
-        { name: "Carnes", items: [
-          { n: "Bife à Duque", p: "22.00", d: "Grelhado, com molho de alho e salsa. Com batata frita" },
-          { n: "Bochecha de Porco", p: "19.00", d: "Cozida a baixa temperatura. Com arroz de alho e coentros" },
-          { n: "Perna de Pato Confitada", p: "19.00", d: "Confitada em vinho do Porto. Com arroz de enchidos" },
-          { n: "Costeleta de Borrego", p: "20.00", d: "Grelhada, com molho cítrico. Com batatas fritas" }
-        ]},
-        { name: "Saladas e Vegetariano", items: [
-          { n: "Salada de Peito de Frango Grelhado", p: "15.00", d: "Alface, tomate, croutons, molho caeser" },
-          { n: "Salada de Camarão", p: "19.00", d: "Alface, tomate, cebola roxa, molho de iogurte e orégãos" },
-          { n: "Salada de Atum Fresco", p: "17.00", d: "Alface, tomate, ovo e molho caeser" },
-          { n: "Salada de Couscous e Queijo de Cabra", p: "14.50", d: "Couscous, alface, legumes e queijo de cabra" },
-          { n: "Braz de Legumes com Azeite Trufado", p: "15.00", d: "Com legumes, batata palha e ovo" },
-          { n: "Risotto de Cogumelos", p: "17.00" }
-        ]},
-        { name: "Sobremesas", items: [
-          { n: "Sobremesas do Dia", p: "8.00" }
-        ]}
       ]}
     ]
   },
@@ -149,7 +147,7 @@ var MENU_DATA = {
     back: "Back to the site",
     note: "Prices in Euros with VAT included at the legal rate in force in Portugal. No dish, food or drink, including the couvert, can be charged if it is not requested by the customer or if it is unused by the customer.",
     divisions: [
-      { name: "Starters & Small Plates", categories: [
+      { name: "Food", categories: [
         { name: "Couvert", wide: true, items: [
           { n: "Mix: Bread, Olives and Olive Oil", p: "4.50" },
           { n: "Bread", p: "3.00" },
@@ -179,6 +177,33 @@ var MENU_DATA = {
           { n: "'Prego Português'", p: "15.00", d: "Steak served in typical 'Bolo do Caco' bread" },
           { n: "Tomato Rice", p: "3.50" },
           { n: "French Fries", p: "3.50" }
+        ]},
+        { id: "pratos", name: "Fishes", items: [
+          { n: "Fresh Grilled Fish (for one person)", p: "18.50", d: "Salmon, sea bream, sea bass or tuna with veggies & potatoes" },
+          { n: "Fish Mix (for two persons)", p: "39.00", d: "Three different fishes with veggies & potatoes" },
+          { n: "Grilled Tiger Prawn", p: "26.00", d: "With spaghetti, sautéed in basil and mint" },
+          { n: "Oven Roasted Octopus", p: "20.00", d: "With sweet potato purée and shoestring leek" },
+          { n: "Duque's Cod", p: "20.00", d: "With roasted potatoes, creamy vegetables and chorizo olive oil" },
+          { n: "Cod Gratin", p: "20.00", d: "With spinach, cream, onions and potatoes" },
+          { n: "White Fish Filet", p: "19.00", d: "With bivalve's rice, lemon and mint" },
+          { n: "Sea Rice", p: "19.00", d: "Moist rice with fish, clams, mussels and prawns" }
+        ]},
+        { name: "Meats", items: [
+          { n: "Duque's Sirloin Steak", p: "22.00", d: "Grilled, with garlic and parsley sauce. With chips" },
+          { n: "Iberian Pork Cheek", p: "19.00", d: "Slowly cooked. With garlic and coriander rice" },
+          { n: "Confit Duck Leg", p: "19.00", d: "Confit in port wine. With portuguese sausages rice" },
+          { n: "Lamb Chop", p: "20.00", d: "Grilled with citrus sauce. With French fries" }
+        ]},
+        { name: "Salads and Vegetarian", items: [
+          { n: "Grilled Chicken Breast Salad", p: "15.00", d: "Lettuce, tomato, croutons and caeser sauce" },
+          { n: "Prawns Salad", p: "19.00", d: "Lettuce, tomato, onion, sauce of yoghurt and oregano" },
+          { n: "Fresh Tuna Salad", p: "17.00", d: "Lettuce, tomato, grated egg and caeser sauce" },
+          { n: "Couscous and Goat Cheese Salad", p: "14.50", d: "Couscous, lettuce, vegetables and goat cheese" },
+          { n: "Vegetable 'Braz' with Truffled Olive Oil", p: "15.00", d: "Vegetables mixed with egg and shoestring potatoes" },
+          { n: "Mushroom Risotto", p: "17.00" }
+        ]},
+        { name: "Desserts", items: [
+          { n: "Daily Desserts", p: "8.00" }
         ]}
       ]},
       { name: "Bar", categories: [
@@ -255,35 +280,6 @@ var MENU_DATA = {
             { n: "Shot Cachaça", p: "3.50" }
           ]}
         ]}
-      ]},
-      { name: "Main Courses", categories: [
-        { name: "Fishes", items: [
-          { n: "Fresh Grilled Fish (for one person)", p: "18.50", d: "Salmon, sea bream, sea bass or tuna with veggies & potatoes" },
-          { n: "Fish Mix (for two persons)", p: "39.00", d: "Three different fishes with veggies & potatoes" },
-          { n: "Grilled Tiger Prawn", p: "26.00", d: "With spaghetti, sautéed in basil and mint" },
-          { n: "Oven Roasted Octopus", p: "20.00", d: "With sweet potato purée and shoestring leek" },
-          { n: "Duque's Cod", p: "20.00", d: "With roasted potatoes, creamy vegetables and chorizo olive oil" },
-          { n: "Cod Gratin", p: "20.00", d: "With spinach, cream, onions and potatoes" },
-          { n: "White Fish Filet", p: "19.00", d: "With bivalve's rice, lemon and mint" },
-          { n: "Sea Rice", p: "19.00", d: "Moist rice with fish, clams, mussels and prawns" }
-        ]},
-        { name: "Meats", items: [
-          { n: "Duque's Sirloin Steak", p: "22.00", d: "Grilled, with garlic and parsley sauce. With chips" },
-          { n: "Iberian Pork Cheek", p: "19.00", d: "Slowly cooked. With garlic and coriander rice" },
-          { n: "Confit Duck Leg", p: "19.00", d: "Confit in port wine. With portuguese sausages rice" },
-          { n: "Lamb Chop", p: "20.00", d: "Grilled with citrus sauce. With French fries" }
-        ]},
-        { name: "Salads and Vegetarian", items: [
-          { n: "Grilled Chicken Breast Salad", p: "15.00", d: "Lettuce, tomato, croutons and caeser sauce" },
-          { n: "Prawns Salad", p: "19.00", d: "Lettuce, tomato, onion, sauce of yoghurt and oregano" },
-          { n: "Fresh Tuna Salad", p: "17.00", d: "Lettuce, tomato, grated egg and caeser sauce" },
-          { n: "Couscous and Goat Cheese Salad", p: "14.50", d: "Couscous, lettuce, vegetables and goat cheese" },
-          { n: "Vegetable 'Braz' with Truffled Olive Oil", p: "15.00", d: "Vegetables mixed with egg and shoestring potatoes" },
-          { n: "Mushroom Risotto", p: "17.00" }
-        ]},
-        { name: "Desserts", items: [
-          { n: "Daily Desserts", p: "8.00" }
-        ]}
       ]}
     ]
   },
@@ -293,7 +289,7 @@ var MENU_DATA = {
     back: "Volver al sitio",
     note: "Precios en euros con IVA incluido a la tasa legal vigente. No se podrá cobrar ningún plato, producto alimenticio o bebida, incluido el couvert, si no lo solicita el cliente o no se puede utilizar.",
     divisions: [
-      { name: "Entrantes y Tapas", categories: [
+      { name: "Comida", categories: [
         { name: "Couvert", wide: true, items: [
           { n: "Mezcla: Pan, Aceitunas y Aceite de Oliva", p: "4.50" },
           { n: "Pan", p: "3.00" },
@@ -323,6 +319,33 @@ var MENU_DATA = {
           { n: "Prego Portugués", p: "15.00", d: "Sándwich de filete de vaca en pan 'bolo do caco'" },
           { n: "Arroz con Tomate", p: "3.50" },
           { n: "Patatas Fritas", p: "3.50" }
+        ]},
+        { id: "pratos", name: "Pescados", items: [
+          { n: "Pescado a la Parrilla (1 persona)", p: "18.50", d: "Salmón, dorada, lubina o tuna con verduras y patatas" },
+          { n: "Parrillada de Pescado (2 personas)", p: "39.00", d: "Tres variedades de pescado con verduras y patatas" },
+          { n: "Gamba Tigre a la Parrilla", p: "26.00", d: "Con pasta salteada en albahaca y menta" },
+          { n: "Pulpo Al Horno", p: "20.00", d: "Con puré de boniato y paja de puerro" },
+          { n: "Bacalao al Duque", p: "20.00", d: "Con patatas al horno, puré de verduras y aceite de chorizo" },
+          { n: "Bacalao Gratinado", p: "20.00", d: "Con espinacas, crema, cebolla y patatas" },
+          { n: "Filete de Pescado Blanco", p: "19.00", d: "Con arroz de bivalvos, limón y menta" },
+          { n: "Arroz de Mar", p: "19.00", d: "Con pescado, almejas, mejillones y gambas" }
+        ]},
+        { name: "Carnes", items: [
+          { n: "Solomillo de Vaca al Duque", p: "22.00", d: "A la parrilla con salsa de ajo y perejil. Con patatas fritas" },
+          { n: "Carrilleras de Cerdo Ibérico", p: "19.00", d: "Cocción a baja temperatura. Con arroz de ajo y cilantros" },
+          { n: "Muslo de Pato en Confit", p: "19.00", d: "Confitado en vino de Oporto. Con arroz de embutidos" },
+          { n: "Chuleta de Cordero", p: "20.00", d: "A la parrilla, con salsa de cítricos y patatas fritas" }
+        ]},
+        { name: "Ensaladas y Vegetariano", items: [
+          { n: "Ensalada de Pechuga de Pollo a la Parrilla", p: "15.00", d: "Lechuga, tomate, picatostes, salsa césar" },
+          { n: "Ensalada de Gambas", p: "19.00", d: "Lechuga, tomate, cebolla y salsa de yogur con orégano" },
+          { n: "Ensalada de Atún Fresco", p: "17.00", d: "Lechuga, tomate, huevo rallado y salsa césar" },
+          { n: "Ensalada de Cuscús y Queso de Cabra", p: "14.50", d: "Cuscús, lechuga, verduras y queso de cabra" },
+          { n: "Verduras a Brás con Aceite de Trufa", p: "15.00", d: "Con verduras, patatas paja y huevo" },
+          { n: "Risotto de Setas", p: "17.00" }
+        ]},
+        { name: "Postres", items: [
+          { n: "Postres del Día", p: "8.00" }
         ]}
       ]},
       { name: "Bar", categories: [
@@ -399,35 +422,6 @@ var MENU_DATA = {
             { n: "Shot Cachaça", p: "3.50" }
           ]}
         ]}
-      ]},
-      { name: "Platos Principales", categories: [
-        { name: "Pescados", items: [
-          { n: "Pescado a la Parrilla (1 persona)", p: "18.50", d: "Salmón, dorada, lubina o tuna con verduras y patatas" },
-          { n: "Parrillada de Pescado (2 personas)", p: "39.00", d: "Tres variedades de pescado con verduras y patatas" },
-          { n: "Gamba Tigre a la Parrilla", p: "26.00", d: "Con pasta salteada en albahaca y menta" },
-          { n: "Pulpo Al Horno", p: "20.00", d: "Con puré de boniato y paja de puerro" },
-          { n: "Bacalao al Duque", p: "20.00", d: "Con patatas al horno, puré de verduras y aceite de chorizo" },
-          { n: "Bacalao Gratinado", p: "20.00", d: "Con espinacas, crema, cebolla y patatas" },
-          { n: "Filete de Pescado Blanco", p: "19.00", d: "Con arroz de bivalvos, limón y menta" },
-          { n: "Arroz de Mar", p: "19.00", d: "Con pescado, almejas, mejillones y gambas" }
-        ]},
-        { name: "Carnes", items: [
-          { n: "Solomillo de Vaca al Duque", p: "22.00", d: "A la parrilla con salsa de ajo y perejil. Con patatas fritas" },
-          { n: "Carrilleras de Cerdo Ibérico", p: "19.00", d: "Cocción a baja temperatura. Con arroz de ajo y cilantros" },
-          { n: "Muslo de Pato en Confit", p: "19.00", d: "Confitado en vino de Oporto. Con arroz de embutidos" },
-          { n: "Chuleta de Cordero", p: "20.00", d: "A la parrilla, con salsa de cítricos y patatas fritas" }
-        ]},
-        { name: "Ensaladas y Vegetariano", items: [
-          { n: "Ensalada de Pechuga de Pollo a la Parrilla", p: "15.00", d: "Lechuga, tomate, picatostes, salsa césar" },
-          { n: "Ensalada de Gambas", p: "19.00", d: "Lechuga, tomate, cebolla y salsa de yogur con orégano" },
-          { n: "Ensalada de Atún Fresco", p: "17.00", d: "Lechuga, tomate, huevo rallado y salsa césar" },
-          { n: "Ensalada de Cuscús y Queso de Cabra", p: "14.50", d: "Cuscús, lechuga, verduras y queso de cabra" },
-          { n: "Verduras a Brás con Aceite de Trufa", p: "15.00", d: "Con verduras, patatas paja y huevo" },
-          { n: "Risotto de Setas", p: "17.00" }
-        ]},
-        { name: "Postres", items: [
-          { n: "Postres del Día", p: "8.00" }
-        ]}
       ]}
     ]
   },
@@ -437,7 +431,7 @@ var MENU_DATA = {
     back: "Retour au site",
     note: "Prix en Euros avec TVA au taux légal en vigueur au Portugal. Aucun plat, nourriture ou boisson, y compris le couvert, ne peut être facturé s'il n'a pas été demandé par le client ou s'il n'est pas utilisé par le client.",
     divisions: [
-      { name: "Entrées et Tapas", categories: [
+      { name: "Cuisine", categories: [
         { name: "Couvert", wide: true, items: [
           { n: "Mix : Pain, Olives, Huile d'Olive", p: "4.50" },
           { n: "Pain", p: "3.00" },
@@ -467,6 +461,33 @@ var MENU_DATA = {
           { n: "'Prego Português'", p: "15.00", d: "Steak servi dans le pain 'Bolo do Caco'" },
           { n: "Riz à la Tomate", p: "3.50" },
           { n: "Pommes de Terre Frites", p: "3.50" }
+        ]},
+        { id: "pratos", name: "Poissons", items: [
+          { n: "Poisson Grillé (1 personne)", p: "18.50", d: "Saumon, dorade, bar ou thon aux légumes et pommes de terre" },
+          { n: "Mix de Poissons Grillés (2 personnes)", p: "39.00", d: "Trois types de poisson aux légumes et pommes de terre" },
+          { n: "Crevette Tigrée Grillée", p: "26.00", d: "Avec spaghetti sauté au basilic et à la menthe" },
+          { n: "Poulpe Rôti au Four", p: "20.00", d: "Avec purée de patates douces et paille de poireau" },
+          { n: "Morue du Duque", p: "20.00", d: "Avec pommes de terre, purée de légumes et huile de chorizo" },
+          { n: "Morue Gratinée", p: "20.00", d: "Avec épinards, crème, oignons et pommes de terre" },
+          { n: "Filet de Poisson Blanc", p: "19.00", d: "Avec riz aux bivalves, citron et menthe" },
+          { n: "Riz de la Mer", p: "19.00", d: "Avec poisson, palourdes, moules et crevettes" }
+        ]},
+        { name: "Viandes", items: [
+          { n: "Surlonge de Bœuf du Duque", p: "22.00", d: "Grillé avec sauce d'ail et persil. Avec frites" },
+          { n: "Joues de Porc Ibérique", p: "19.00", d: "Cuit à basse température. Avec riz à l'ail et coriandre" },
+          { n: "Confit de Cuisse de Canard", p: "19.00", d: "Confit au Porto. Avec riz aux saucisses" },
+          { n: "Côtelette d'Agneau Grillée", p: "20.00", d: "Avec sauce d'agrumes et frites" }
+        ]},
+        { name: "Salades et Végétariens", items: [
+          { n: "Salade à la Poitrine de Poulet Grillée", p: "15.00", d: "Laitue, tomate, croûtons et sauce caeser" },
+          { n: "Salade de Crevettes", p: "19.00", d: "Laitue, tomate, oignon, sauce au yaourt et origan" },
+          { n: "Salade de Thon Frais", p: "17.00", d: "Laitue, tomate, œuf et sauce caeser" },
+          { n: "Salade de Couscous au Fromage de Chèvre", p: "14.50", d: "Couscous, laitue, légumes et fromage de chèvre" },
+          { n: "'Braz' aux Légumes avec Huile d'Olive Truffée", p: "15.00", d: "Légumes avec œuf et pommes de terre paille" },
+          { n: "Risotto aux Champignons", p: "17.00" }
+        ]},
+        { name: "Desserts", items: [
+          { n: "Desserts du Jour", p: "8.00" }
         ]}
       ]},
       { name: "Bar", categories: [
@@ -543,35 +564,6 @@ var MENU_DATA = {
             { n: "Shot Cachaça", p: "3.50" }
           ]}
         ]}
-      ]},
-      { name: "Plats Principaux", categories: [
-        { name: "Poissons", items: [
-          { n: "Poisson Grillé (1 personne)", p: "18.50", d: "Saumon, dorade, bar ou thon aux légumes et pommes de terre" },
-          { n: "Mix de Poissons Grillés (2 personnes)", p: "39.00", d: "Trois types de poisson aux légumes et pommes de terre" },
-          { n: "Crevette Tigrée Grillée", p: "26.00", d: "Avec spaghetti sauté au basilic et à la menthe" },
-          { n: "Poulpe Rôti au Four", p: "20.00", d: "Avec purée de patates douces et paille de poireau" },
-          { n: "Morue du Duque", p: "20.00", d: "Avec pommes de terre, purée de légumes et huile de chorizo" },
-          { n: "Morue Gratinée", p: "20.00", d: "Avec épinards, crème, oignons et pommes de terre" },
-          { n: "Filet de Poisson Blanc", p: "19.00", d: "Avec riz aux bivalves, citron et menthe" },
-          { n: "Riz de la Mer", p: "19.00", d: "Avec poisson, palourdes, moules et crevettes" }
-        ]},
-        { name: "Viandes", items: [
-          { n: "Surlonge de Bœuf du Duque", p: "22.00", d: "Grillé avec sauce d'ail et persil. Avec frites" },
-          { n: "Joues de Porc Ibérique", p: "19.00", d: "Cuit à basse température. Avec riz à l'ail et coriandre" },
-          { n: "Confit de Cuisse de Canard", p: "19.00", d: "Confit au Porto. Avec riz aux saucisses" },
-          { n: "Côtelette d'Agneau Grillée", p: "20.00", d: "Avec sauce d'agrumes et frites" }
-        ]},
-        { name: "Salades et Végétariens", items: [
-          { n: "Salade à la Poitrine de Poulet Grillée", p: "15.00", d: "Laitue, tomate, croûtons et sauce caeser" },
-          { n: "Salade de Crevettes", p: "19.00", d: "Laitue, tomate, oignon, sauce au yaourt et origan" },
-          { n: "Salade de Thon Frais", p: "17.00", d: "Laitue, tomate, œuf et sauce caeser" },
-          { n: "Salade de Couscous au Fromage de Chèvre", p: "14.50", d: "Couscous, laitue, légumes et fromage de chèvre" },
-          { n: "'Braz' aux Légumes avec Huile d'Olive Truffée", p: "15.00", d: "Légumes avec œuf et pommes de terre paille" },
-          { n: "Risotto aux Champignons", p: "17.00" }
-        ]},
-        { name: "Desserts", items: [
-          { n: "Desserts du Jour", p: "8.00" }
-        ]}
       ]}
     ]
   },
@@ -581,7 +573,7 @@ var MENU_DATA = {
     back: "Torna al sito",
     note: "Prezzi in euro con IVA inclusa all'aliquota legale in vigore. Nessuna pietanza, prodotto alimentare o bevanda, incluso il coperto, può essere addebitato se non richiesto dal cliente o se non è stato da questo consumato.",
     divisions: [
-      { name: "Antipasti e Stuzzichini", categories: [
+      { name: "Cucina", categories: [
         { name: "Coperto", wide: true, items: [
           { n: "Mix: Pane, Olive e Olio d'Oliva", p: "4.50" },
           { n: "Pane", p: "3.00" },
@@ -611,6 +603,33 @@ var MENU_DATA = {
           { n: "'Prego Português'", p: "15.00", d: "Fettina di manzo nel pane 'Bolo do Caco'" },
           { n: "Riso al Pomodoro", p: "3.50" },
           { n: "Patate Fritte", p: "3.50" }
+        ]},
+        { id: "pratos", name: "Pesce", items: [
+          { n: "Pesce Fresco alla Griglia (1 persona)", p: "18.50", d: "Salmone, orata, branzino o tonno con verdure e patate al forno" },
+          { n: "Grigliata Mista di Pesce (2 persone)", p: "39.00", d: "Tre tipi di pesce con verdure e patate al forno" },
+          { n: "Gamberoni Tigre alla Griglia", p: "26.00", d: "Con spaghetti saltati in basilico e menta" },
+          { n: "Polpo al Forno", p: "20.00", d: "Con purè di patate dolci e paglia di porro" },
+          { n: "Baccalà 'Duque'", p: "20.00", d: "Con patate al forno, purè di spinaci e olio d'oliva con chorizo" },
+          { n: "Baccalà Gratinato", p: "20.00", d: "Con spinaci, crema, cipolle e patate" },
+          { n: "Filetto di Pesce Bianco", p: "19.00", d: "Con riso di bivalve, limone e menta" },
+          { n: "Riso del Mare", p: "19.00", d: "Con pesce, vongole, cozze e gamberi" }
+        ]},
+        { name: "Carne", items: [
+          { n: "Bistecca di Controfiletto 'Duque'", p: "22.00", d: "Alla griglia con salsa d'aglio e prezzemolo. Con patatine fritte" },
+          { n: "Guancia di Maiale Iberico", p: "19.00", d: "Cotta a fuoco lento. Con riso all'aglio e coriandolo" },
+          { n: "Coscia d'Anatra Confit", p: "19.00", d: "Confit nel vino di Porto. Con riso di insaccati" },
+          { n: "Costata di Agnello", p: "20.00", d: "Alla griglia, con succo di agrumi. Con patatine fritte" }
+        ]},
+        { name: "Insalate e Vegetariani", items: [
+          { n: "Insalata di Petto di Pollo alla Griglia", p: "15.00", d: "Insalata verde, pomodoro, crostini e salsa caeser" },
+          { n: "Insalata di Gamberi", p: "19.00", d: "Insalata verde, pomodoro, cipolla, salsa di yogurt e origano" },
+          { n: "Insalata di Tonno Fresco", p: "17.00", d: "Insalata verde, pomodoro, uovo e salsa caeser" },
+          { n: "Insalata di Cuscus e Formaggio di Capra", p: "14.50", d: "Cuscus, insalata verde, verdure e formaggio di capra" },
+          { n: "'Braz' di Verdure con Olio di Oliva Tartufato", p: "15.00", d: "Verdure mescolate con uova e paglia di patate" },
+          { n: "Risotto ai Funghi", p: "17.00" }
+        ]},
+        { name: "Dolci", items: [
+          { n: "Dolci Vari", p: "8.00" }
         ]}
       ]},
       { name: "Bar", categories: [
@@ -686,35 +705,6 @@ var MENU_DATA = {
             { n: "Shot Tequilla", p: "3.50" },
             { n: "Shot Cachaça", p: "3.50" }
           ]}
-        ]}
-      ]},
-      { name: "Piatti Principali", categories: [
-        { name: "Pesce", items: [
-          { n: "Pesce Fresco alla Griglia (1 persona)", p: "18.50", d: "Salmone, orata, branzino o tonno con verdure e patate al forno" },
-          { n: "Grigliata Mista di Pesce (2 persone)", p: "39.00", d: "Tre tipi di pesce con verdure e patate al forno" },
-          { n: "Gamberoni Tigre alla Griglia", p: "26.00", d: "Con spaghetti saltati in basilico e menta" },
-          { n: "Polpo al Forno", p: "20.00", d: "Con purè di patate dolci e paglia di porro" },
-          { n: "Baccalà 'Duque'", p: "20.00", d: "Con patate al forno, purè di spinaci e olio d'oliva con chorizo" },
-          { n: "Baccalà Gratinato", p: "20.00", d: "Con spinaci, crema, cipolle e patate" },
-          { n: "Filetto di Pesce Bianco", p: "19.00", d: "Con riso di bivalve, limone e menta" },
-          { n: "Riso del Mare", p: "19.00", d: "Con pesce, vongole, cozze e gamberi" }
-        ]},
-        { name: "Carne", items: [
-          { n: "Bistecca di Controfiletto 'Duque'", p: "22.00", d: "Alla griglia con salsa d'aglio e prezzemolo. Con patatine fritte" },
-          { n: "Guancia di Maiale Iberico", p: "19.00", d: "Cotta a fuoco lento. Con riso all'aglio e coriandolo" },
-          { n: "Coscia d'Anatra Confit", p: "19.00", d: "Confit nel vino di Porto. Con riso di insaccati" },
-          { n: "Costata di Agnello", p: "20.00", d: "Alla griglia, con succo di agrumi. Con patatine fritte" }
-        ]},
-        { name: "Insalate e Vegetariani", items: [
-          { n: "Insalata di Petto di Pollo alla Griglia", p: "15.00", d: "Insalata verde, pomodoro, crostini e salsa caeser" },
-          { n: "Insalata di Gamberi", p: "19.00", d: "Insalata verde, pomodoro, cipolla, salsa di yogurt e origano" },
-          { n: "Insalata di Tonno Fresco", p: "17.00", d: "Insalata verde, pomodoro, uovo e salsa caeser" },
-          { n: "Insalata di Cuscus e Formaggio di Capra", p: "14.50", d: "Cuscus, insalata verde, verdure e formaggio di capra" },
-          { n: "'Braz' di Verdure con Olio di Oliva Tartufato", p: "15.00", d: "Verdure mescolate con uova e paglia di patate" },
-          { n: "Risotto ai Funghi", p: "17.00" }
-        ]},
-        { name: "Dolci", items: [
-          { n: "Dolci Vari", p: "8.00" }
         ]}
       ]}
     ]

@@ -6,8 +6,7 @@
   var supported = ['pt', 'en', 'fr', 'es', 'it'];
   var PAGES = [
     { index: 0, href: 'carta-entradas.html' },
-    { index: 1, href: 'carta-bar.html' },
-    { index: 2, href: 'carta-pratos.html' }
+    { index: 1, href: 'carta-bar.html' }
   ];
 
   document.body.classList.add('carta-fade-init');
@@ -41,6 +40,7 @@
 
   function renderCategory(cat) {
     var block = el('div', 'menu-category' + (cat.wide ? ' menu-category--wide' : ''));
+    if (cat.id) block.id = cat.id;
     block.appendChild(el('h2', 'menu-category__title', cat.name));
 
     if (cat.items) {
@@ -127,6 +127,11 @@
   });
 
   renderContent(getSavedLang());
+
+  if (location.hash) {
+    var target = document.getElementById(location.hash.slice(1));
+    if (target) setTimeout(function () { target.scrollIntoView(); }, 60);
+  }
 
   var cartaHero = document.getElementById('cartaHero');
 
