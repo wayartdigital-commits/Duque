@@ -1052,3 +1052,17 @@ html:not([lang="pt"]) .only-pt{ display:none !important; }
 .grupo-cta{ text-align:center; color:var(--color-cream); margin-top:10px; }
 .grupo-cta p{ margin-bottom:22px; font-size:.95rem; }
 .grupo-cta a:not(.btn){ color:var(--color-primary-light); font-weight:700; }
+
+/* ===== Botão do menu legível no modo escuro forçado dos telemóveis (Samsung Internet, etc.) ===== */
+:root{ color-scheme:dark; }
+.nav-toggle{
+  background:rgba(34,16,7,.62);
+  border:1px solid rgba(253,246,234,.55);
+  -webkit-backdrop-filter:blur(6px);
+  backdrop-filter:blur(6px);
+}
+.nav-toggle span{ background:#fdf6ea; height:2px; }
+@media (prefers-color-scheme: dark){
+  .nav-toggle{ background:rgba(34,16,7,.62); border-color:rgba(253,246,234,.55); }
+  .nav-toggle span{ background:#fdf6ea; }
+}
